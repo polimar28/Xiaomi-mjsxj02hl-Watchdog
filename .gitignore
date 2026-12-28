@@ -1,0 +1,6 @@
+*.log
+*.log.old
+*.count
+*.bak
+*.new
+*.zip
